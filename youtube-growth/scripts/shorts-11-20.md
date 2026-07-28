@@ -1,5 +1,8 @@
-# Scripts 11–20 — Style Block B
-**Voice:** crisp female, documentary, 1.0× · **Palette:** charcoal + amber · **Motion:** slow push-ins, minimal type
+# Scripts 11–20
+
+> **Style blocks in this file** (blocks rotate every 8 uploads, so they straddle these files):
+> - **Shorts 11–16 → Block B:** crisp female, documentary, 1.0× · charcoal + amber · slow push-ins, minimal type
+> - **Shorts 17–20 → Block C:** neutral male, punchy, 1.1× · near-black + acid green · screen-record + zoom pops
 
 Format key — `VO:` spoken · `TEXT:` burned-in overlay · `VIS:` what's on screen · `⏱` timestamp
 
@@ -220,6 +223,8 @@ Format key — `VO:` spoken · `TEXT:` burned-in overlay · `VIS:` what's on scr
 **Pinned:** Full log, every purchase, what I'd change → [long-form #3]
 
 ---
+
+> 🎨 **BLOCK C STARTS HERE** — switch to neutral male punchy voice (1.1×), near-black + acid green palette, screen-record with zoom pops.
 
 ## Short 17 — RAG Explained With A Library
 **P1 · H4 · 30s · Day 17**

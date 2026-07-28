@@ -167,7 +167,7 @@ Each has: **concept** (what's in frame), **text** (the overlay), and **prompt** 
 **Text:** `HANDS OFF`
 **Prompt:** Open laptop on a clean desk with a pair of hands resting deliberately away from the keyboard, coral-coloured sound waves flowing toward the screen, warm off-white background, bright airy lighting, photorealistic, vertical.
 
-### 27 — This AI Mistake Cost Me $400 · Block D
+### 27 — This AI Mistake Cost Me $412 · Block D
 **Concept:** An invoice with a huge coral spike graph tearing through it.
 **Text:** `$412 OVERNIGHT`
 **Prompt:** Clean printed invoice on an off-white surface with a jagged coral red spike graph bursting through and tearing the paper, sharp shadow, editorial photography style, high detail, vertical.

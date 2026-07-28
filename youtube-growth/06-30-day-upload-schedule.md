@@ -10,6 +10,10 @@ Times are **your local audience peak windows**. Two slots alternate so both get 
 
 Because Shorts decide most of their fate within ~2 hours of publishing, the slot matters more than most people think — and *consistency of slot* matters more than posting daily at random times.
 
+Slots alternate AM/PM day to day, **except Fridays, which are always PM** — Friday evening is the strongest share window of the week, so it's worth breaking the alternation for. That gives a final split of 17 PM / 13 AM across the month.
+
+> **⚠️ Bridge links before you publish.** Long-form anchors land on Days 7, 14, 21 and 28, but Shorts published *before* each anchor still need a working pinned comment. Two options: (a) publish the long-form as **unlisted** at the start of each week so the link is live from Day 1 and flip it to public on the anchor day, or (b) pin a comment naming the video with "dropping Sunday" and edit in the link on release. Option (a) protects the bridge rate — the metric this whole funnel is built on — so it's the recommended one.
+
 ---
 
 ## Week 0 — Prep (28 Jul → 2 Aug)
@@ -41,7 +45,7 @@ Because Shorts decide most of their fate within ~2 hours of publishing, the slot
 | 7 | Sun 9 Aug | 07 | Turn 400 PDFs Into One Searchable Brain | P2 | 18:30 | + **LONG-FORM #1 at 11:00** |
 
 **🎬 Long-form anchor #1 — Sun 9 Aug, 11:00**
-*"How AI Agents Actually Work (Memory, Loops & Why They Fail)"* — 11 min. Destination for Shorts 01, 03, 04, 06, 07. Every one of those pinned comments points here.
+*"How AI Agents Actually Work (Memory, Loops & Why They Fail)"* — 11 min. **Destination for Shorts 01–09** (every pinned comment in week 1 and the first two of week 2 points here). Published mid-sprint so the Shorts that precede it drive traffic on release day, and the ones after it inherit a live link.
 
 **📌 Community posts:** Wed (poll: "biggest AI frustration?"), Sat (behind-the-scenes on the repo)
 
@@ -61,7 +65,7 @@ Because Shorts decide most of their fate within ~2 hours of publishing, the slot
 | 14 | Sun 16 Aug | 14 | "AI Will Take Your Job" Is Backwards | P3 | 18:30 | Highest share ceiling. + **LONG-FORM #2 at 11:00** |
 
 **🎬 Long-form anchor #2 — Sun 16 Aug, 11:00**
-*"I Automated 6 Hours Of My Week With AI Agents (Full Builds)"* — 14 min. Destination for Shorts 03, 11, 13, 14, 15.
+*"I Automated 6 Hours Of My Week With AI Agents (Full Builds)"* — 14 min. **Destination for Shorts 10–15.**
 
 **📌 Community:** Mon (best comment from week 1), Thu (poll: IDE vs terminal), Sat (teaser frame for LF2)
 
@@ -83,7 +87,7 @@ Because Shorts decide most of their fate within ~2 hours of publishing, the slot
 | 21 | Sun 23 Aug | 21 | MCP Is The USB-C Of AI | P1 | 18:30 | + **LONG-FORM #3 at 11:00** |
 
 **🎬 Long-form anchor #3 — Sun 23 Aug, 11:00**
-*"I Gave An AI Agent My Credit Card (Unedited Experiment)"* — 12 min. Destination for Shorts 16, 19, 20, 21. Highest-ceiling long-form of the month.
+*"I Gave An AI Agent My Credit Card (Unedited Experiment)"* — 12 min. **Destination for Shorts 16–21.** Highest-ceiling long-form of the month.
 
 **📌 Community:** Tue (poll: "would you give an agent your card?" — seeds Short 16), Fri (repo milestone), Sun (LF3 announcement)
 
@@ -107,7 +111,7 @@ Because Shorts decide most of their fate within ~2 hours of publishing, the slot
 | 30 | Tue 1 Sep | 30 | How AI Agents Actually Remember You | P1 | 18:30 | **Finale** — loops back to Short 01 |
 
 **🎬 Long-form anchor #4 — Sun 30 Aug, 11:00**
-*"Every AI Tool I Tested This Month (And What I Actually Kept)"* — 13 min. Destination for Shorts 22, 23, 25, 27, 28, 29.
+*"Every AI Tool I Tested This Month (And What I Actually Kept)"* — 13 min. **Destination for Shorts 22–30.**
 
 **📌 Community:** Mon (month-1 numbers, transparently), Thu (poll: what to cover in September), Sun (playlist: "Start Here — Agent Basics", pairing Shorts 01 + 30)
 

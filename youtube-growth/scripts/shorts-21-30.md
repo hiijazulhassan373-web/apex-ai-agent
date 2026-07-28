@@ -1,6 +1,8 @@
-# Scripts 21–30 — Style Blocks C & D
-**21–24 (Block C):** neutral male, punchy, 1.1× · black + acid green · screen-record + zoom pops
-**25–30 (Block D):** warm female, explainer, 1.0× · off-white + coral · whiteboard/diagram motion
+# Scripts 21–30
+
+> **Style blocks in this file** (blocks rotate every 8 uploads, so they straddle these files):
+> - **Shorts 21–24 → Block C:** neutral male, punchy, 1.1× · near-black + acid green · screen-record + zoom pops
+> - **Shorts 25–30 → Block D:** warm female, explainer, 1.0× · off-white + coral · whiteboard/diagram motion
 
 Format key — `VO:` spoken · `TEXT:` burned-in overlay · `VIS:` what's on screen · `⏱` timestamp
 
@@ -145,6 +147,8 @@ Format key — `VO:` spoken · `TEXT:` burned-in overlay · `VIS:` what's on scr
 
 ---
 
+> 🎨 **BLOCK D STARTS HERE** — switch to warm female explainer voice (1.0×), off-white + coral palette, whiteboard/diagram motion.
+
 ## Short 25 — When Two AI Agents Beat One
 **P1 · H4 · 34s · Day 25**
 
@@ -216,7 +220,7 @@ Format key — `VO:` spoken · `TEXT:` burned-in overlay · `VIS:` what's on scr
 
 ---
 
-## Short 27 — This AI Mistake Cost Me $400
+## Short 27 — This AI Mistake Cost Me $412
 **P4 · H3 · 36s · Day 27**
 
 > **⏱0:00 — FRAME ONE**

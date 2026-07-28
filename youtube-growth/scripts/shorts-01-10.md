@@ -1,5 +1,8 @@
-# Scripts 1–10 — Style Block A
-**Voice:** warm male, conversational, 1.05× · **Palette:** deep navy + electric cyan · **Motion:** fast cuts, kinetic type
+# Scripts 1–10
+
+> **Style blocks in this file** (blocks rotate every 8 uploads, so they straddle these files):
+> - **Shorts 01–08 → Block A:** warm male, conversational, 1.05× · deep navy + electric cyan · fast cuts, kinetic type
+> - **Shorts 09–10 → Block B:** crisp female, documentary, 1.0× · charcoal + amber · slow push-ins, minimal type
 
 Format key — `VO:` spoken · `TEXT:` burned-in overlay · `VIS:` what's on screen · `⏱` timestamp
 
@@ -302,6 +305,8 @@ Format key — `VO:` spoken · `TEXT:` burned-in overlay · `VIS:` what's on scr
 **Pinned:** Which one has burned you? 👇
 
 ---
+
+> 🎨 **BLOCK B STARTS HERE** — switch to crisp female documentary voice (1.0×), charcoal + amber palette, slow push-ins with minimal type.
 
 ## Short 09 — The 4-Step Loop Behind Every AI Agent
 **P1 · H4 · 30s · Day 9**

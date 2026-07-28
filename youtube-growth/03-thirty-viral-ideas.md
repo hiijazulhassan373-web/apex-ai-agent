@@ -31,7 +31,7 @@ Hooks: **H1** Contradiction · **H2** Result-first · **H3** Cost/stakes · **H4
 | 24 | Your AI Detector Is Wrong | P3 | H1 | 30s | Students, teachers, writers all care. Crosses out of the tech audience |
 | 25 | When Two AI Agents Beat One | P1 | H4 | 34s | Multi-agent orchestration, explained without jargon |
 | 26 | I Control My Whole Laptop By Talking | P2 | H2 | 33s | Visually spectacular. Demo does the persuading |
-| 27 | This AI Mistake Cost Me $400 | P4 | H3 | 36s | Specific number in frame one. Cautionary tales get sent to friends |
+| 27 | This AI Mistake Cost Me $412 | P4 | H3 | 36s | Specific number in frame one. Cautionary tales get sent to friends |
 | 28 | I Audited AI-Written Code | P3 | H5 | 35s | "Vibe coding" backlash — timely, and devs will argue |
 | 29 | Free AI vs $200/Month AI | P4 | H6 | 38s | Blind-test format. Price anchor guarantees the click |
 | 30 | How AI Agents Actually Remember You | P1 | H4 | 32s | Slightly unsettling framing of a technical topic. Loops perfectly into #1 |
@@ -40,10 +40,11 @@ Hooks: **H1** Contradiction · **H2** Result-first · **H3** Cost/stakes · **H4
 
 ## Slate composition check
 
-- **Pillar mix:** P1 ×9 (30 %) · P2 ×7 (23 %) · P3 ×6 (20 %) · P4 ×6 (20 %) · P5 ×3 (10 %) ✅ matches strategy
-- **Hook mix:** H4 ×10 · H1 ×6 · H2 ×7 · H6 ×4 · H3 ×2 · H5 ×3 — deliberately H4/H2 heavy, they carry the highest completion in this niche
+- **Pillar mix:** P1 ×8 (27 %) · P2 ×7 (23 %) · P3 ×6 (20 %) · P4 ×6 (20 %) · P5 ×3 (10 %) ✅ within tolerance of the strategy targets in `02`
+- **Hook mix:** H4 ×9 · H2 ×7 · H1 ×6 · H6 ×4 · H3 ×2 · H5 ×2 — deliberately H4/H2 heavy, they carry the highest completion in this niche
 - **Evergreen vs timely:** 24 evergreen / 6 timely (#5, #10, #12, #20, #23, #28) — the 70/30 split that balances spikes against compounding traffic
-- **Average length:** 33s — inside the 22–45s band
+- **Average length:** 33.2s — every Short inside the 22–45s band (shortest 26s, longest 40s)
+- **No two consecutive uploads share a pillar** ✅ verified across all 30
 
 ## Reserve ideas (swap in if one gets killed at review)
 

@@ -21,6 +21,7 @@
 | [`05-thumbnail-ideas.md`](05-thumbnail-ideas.md) | Thumbnail/cover concept, text overlay, colour system and prompt for all 30 |
 | [`06-30-day-upload-schedule.md`](06-30-day-upload-schedule.md) | Day-by-day calendar, publish times, batching plan, long-form anchors |
 | [`07-kpis-and-review-loop.md`](07-kpis-and-review-loop.md) | Benchmarks, weekly review ritual, kill/scale rules, troubleshooting table |
+| [`validate.py`](validate.py) | Consistency checker — run it after any edit to confirm all 30 Shorts still line up across every file |
 
 ---
 
@@ -45,7 +46,36 @@ youtube-growth/
 ├── 04-seo-...                    ← copy/paste into YouTube Studio
 ├── 05-thumbnail-ideas.md         ← hand to designer or image model
 ├── 06-30-day-upload-schedule.md  ← the calendar
-└── 07-kpis-and-review-loop.md    ← how you decide what's next
+├── 07-kpis-and-review-loop.md    ← how you decide what's next
+└── validate.py                   ← run after edits to check consistency
 ```
 
-**Production loop:** batch-record Sun (ideas 1–10 style block) → edit Mon/Tue → schedule the week → publish daily → Friday review against `07`.
+```bash
+python3 youtube-growth/validate.py   # verifies all 30 line up across every file
+```
+
+**Production loop:** batch-record Sun → edit Mon/Tue → schedule the week → publish daily → Friday review against `07`.
+
+---
+
+## ⚠️ Before you publish anything
+
+These placeholders appear throughout `04` and the script files. Find-and-replace them once, and nothing will ship with a dead link:
+
+| Placeholder | Replace with |
+|---|---|
+| `[LF1]` | Long-form anchor #1 URL — *"How AI Agents Actually Work"* (Day 7) |
+| `[LF2]` | Long-form anchor #2 URL — *"I Automated 6 Hours Of My Week"* (Day 14) |
+| `[LF3]` | Long-form anchor #3 URL — *"I Gave An AI Agent My Credit Card"* (Day 21) |
+| `[LF4]` | Long-form anchor #4 URL — *"Every AI Tool I Tested This Month"* (Day 28) |
+| `[REPO]` | This repository's URL |
+| `[NEWSLETTER]` | Your newsletter signup URL (or delete the line) |
+
+```bash
+# quick check that nothing unfilled remains
+grep -rn '\[LF[0-9]\]\|\[REPO\]\|\[NEWSLETTER\]' youtube-growth/
+```
+
+Publish each long-form **unlisted at the start of its week** so the Shorts that precede it have a live link to point at — see the note in `06`.
+
+**Two things to adapt to your own situation:** the publish times (07:30 / 18:30) should be checked against your actual audience-activity graph in YouTube Studio after week 1, and the four long-form anchors assume you can film them — if not, cut to two and extend the sprint.

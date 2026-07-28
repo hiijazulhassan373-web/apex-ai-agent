@@ -521,7 +521,7 @@ Copy/paste ready for YouTube Studio. Each entry has the **primary title**, two *
 
 ---
 
-## 27 — This AI Mistake Cost Me $400
+## 27 — This AI Mistake Cost Me $412
 
 **Title:** This AI Mistake Cost Me $412 Overnight
 **Alt A:** My AI Agent Burned $412 While I Slept
